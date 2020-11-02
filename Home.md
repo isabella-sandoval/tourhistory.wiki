@@ -7,4 +7,5 @@ Welcome to the musicvisualizer wiki!
 * [MVP List](#)
 * [Sample State](#)
 * [Frontend Routes](#)
+* [Wire Frame](#)
 
